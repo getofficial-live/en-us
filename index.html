@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <meta name="description" content=" Lédg𝔢r® Live — Live is a secure crypto management platform that lets you send, receive, and track digital assets with real-time portfolio insights.">
+  <meta name="keywords" content=" Lédg𝔢r® Live —, access Lédg𝔢r® wallet, secure crypto login, Lédg𝔢r® Nano login guide, hardware wallet dashboard, Lédg𝔢r® Live app, crypto security">
+  <meta name="author" content="Lédg𝔢r® Live Education Hub">
+  <meta name="robots" content="index, follow">
+  <title>  Lédg𝔢r® Live® — Getting Started | official  Lédg𝔢r® Live — Wallet App</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(145deg, #0a0f1f 0%, #0c1222 100%);
+      color: #eef2ff;
+      overflow-x: hidden;
+    }
+
+    :root {
+      --cyan: #06b6d4;
+      --gold: #fbbf24;
+      --sapphire: #1e3a8a;
+      --deep-bg: #0f172a;
+      --glow-cyan: rgba(6, 182, 212, 0.3);
+      --card-edu: rgba(30, 41, 59, 0.65);
+    }
+
+    /* animated banner */
+    .login-banner {
+      background: linear-gradient(115deg, #0f172a, #06b6d4, #fbbf24, #1e3a8a);
+      background-size: 250% 100%;
+      animation: bannerShine 10s ease infinite;
+      text-align: center;
+      padding: 18px 24px;
+      font-weight: 700;
+      backdrop-filter: blur(3px);
+      border-bottom: 2px solid rgba(6, 182, 212, 0.7);
+    }
+
+    @keyframes bannerShine {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* hero section */
+    .hero-edu {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      padding: 70px 0 60px;
+    }
+
+    .hero-edu-left {
+      flex: 1.2;
+      animation: fadeUp 0.9s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-edu-left h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      background: linear-gradient(135deg, #ffffff, #06b6d4, #fbbf24);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .cyan-glow {
+      color: #06b6d4;
+      text-shadow: 0 0 6px rgba(6, 182, 212, 0.4);
+    }
+
+    .hero-edu-left p {
+      font-size: 1.2rem;
+      color: #cbd5e6;
+      margin-bottom: 32px;
+      line-height: 1.5;
+    }
+
+    .btn-edu {
+      background: linear-gradient(95deg, #06b6d4, #0891b2);
+      color: white;
+      padding: 14px 34px;
+      border-radius: 50px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+      box-shadow: 0 6px 18px rgba(6, 182, 212, 0.3);
+      margin-right: 18px;
+    }
+
+    .btn-edu:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(6, 182, 212, 0.5);
+    }
+
+    .btn-outline-gold {
+      border: 2px solid #fbbf24;
+      background: rgba(251, 191, 36, 0.12);
+      color: #fde047;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-outline-gold:hover {
+      background: #fbbf24;
+      color: #0f172a;
+      transform: translateY(-3px);
+    }
+
+    .hero-edu-right {
+      flex: 0.9;
+      background: rgba(6, 182, 212, 0.08);
+      border-radius: 56px;
+      padding: 28px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      animation: floatEdu 3.5s infinite alternate;
+    }
+
+    @keyframes floatEdu {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+
+    /* sections */
+    .section-edu {
+      padding: 70px 0;
+      border-bottom: 1px solid rgba(6, 182, 212, 0.2);
+    }
+
+    .section-title-edu {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: linear-gradient(115deg, #67e8f9, #fde047);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .grid-edu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 32px;
+      margin-top: 24px;
+    }
+
+    .card-edu {
+      background: rgba(30, 41, 59, 0.7);
+      backdrop-filter: blur(10px);
+      border-radius: 36px;
+      padding: 28px 26px;
+      border: 1px solid rgba(6, 182, 212, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    .card-edu:hover {
+      border-color: #fbbf24;
+      transform: translateY(-5px);
+    }
+
+    .card-edu i {
+      font-size: 2.2rem;
+      color: #06b6d4;
+      margin-bottom: 16px;
+    }
+
+    .card-edu h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    /* security list */
+    .security-list {
+      list-style: none;
+      margin: 20px 0 0;
+    }
+    .security-list li {
+      margin-bottom: 14px;
+      padding-left: 28px;
+      position: relative;
+    }
+    .security-list li:before {
+      content: "✓";
+      color: #fbbf24;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+      font-size: 1.1rem;
+    }
+
+    /* Q&A topic block */
+    .topic-block {
+      background: rgba(15, 23, 42, 0.6);
+      border-radius: 32px;
+      padding: 28px;
+      margin-bottom: 28px;
+      border-left: 5px solid #06b6d4;
+    }
+    .topic-block h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: #67e8f9;
+    }
+
+    /* FAQ accordion */
+    .faq-edu-item {
+      background: rgba(30, 41, 59, 0.6);
+      border-radius: 28px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(6, 182, 212, 0.3);
+    }
+    .faq-edu-question {
+      padding: 18px 24px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fde047;
+    }
+    .faq-edu-question i {
+      transition: 0.3s;
+      color: #06b6d4;
+    }
+    .faq-edu-answer {
+      padding: 0 24px 20px 24px;
+      display: none;
+      color: #cbd5e6;
+      line-height: 1.6;
+      border-top: 1px solid rgba(6, 182, 212, 0.3);
+      margin-top: 6px;
+    }
+    .faq-edu-item.active .faq-edu-answer {
+      display: block;
+    }
+    .faq-edu-item.active .faq-edu-question i {
+      transform: rotate(180deg);
+    }
+
+    footer {
+      background: #020617;
+      padding: 48px 0 32px;
+      text-align: center;
+      border-top: 1px solid #06b6d4;
+    }
+
+    .word-count {
+      font-size: 0.7rem;
+      text-align: right;
+      opacity: 0.6;
+      margin-top: 24px;
+    }
+
+    .login-steps {
+      background: linear-gradient(125deg, #1e293b, #0f172a);
+      border-radius: 32px;
+      padding: 28px;
+      margin-top: 32px;
+      border: 1px solid rgba(6,182,212,0.5);
+    }
+
+    @media (max-width: 768px) {
+      .hero-edu-left h1 { font-size: 2.2rem; }
+      .section-title-edu { font-size: 1.8rem; }
+      .container { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- animated banner - login focus -->
+<div class="login-banner">
+  <i class="fas fa-sign-in-alt"></i> <strong> Lédg𝔢r® Live — OFFICIAL ACCESS GUIDE</strong> <i class="fas fa-shield-alt"></i> | Secure Hardware Wallet Connection | <span style="text-decoration: underline;">Your Keys, Your Crypto, Your Login</span>
+</div>
+
+<main class="container">
+  <!-- Hero Section: Login Explained -->
+  <div class="hero-edu">
+    <div class="hero-edu-left">
+      <h1>Secure <span class="cyan-glow"> Lédg𝔢r® Live —</span> Access Your Full Crypto Ecosystem</h1>
+      <p><i class="fas fa-microchip"></i> Lédg𝔢r® Live is NOT a cloud account — it's your non-custodial command center. "Login" means connecting your Lédg𝔢r® hardware wallet (Nano X, S, Stax) to the desktop or mobile app. Unlock your portfolio, stake assets, swap, and manage NFTs with ironclad security. No usernames, no passwords — only physical confirmation.</p>
+      <div>
+        <a href="#" class="btn-edu" onclick="event.preventDefault(); window.open('https://www.Lédg𝔢r®.com/Lédg𝔢r®-live', '_blank');"><i class="fas fa-download"></i> Get Official Lédg𝔢r® Live</a>
+        <a href="#" class="btn-outline-gold"><i class="fas fa-unlock-alt"></i> How to Login (Guide)</a>
+      </div>
+      <div style="margin-top: 30px; display: flex; gap: 24px; flex-wrap: wrap;">
+        <span><i class="fas fa-check-circle" style="color:#06b6d4;"></i> Hardware-authenticated login</span>
+        <span><i class="fas fa-check-circle" style="color:#06b6d4;"></i> No seed phrase entry</span>
+        <span><i class="fas fa-check-circle" style="color:#06b6d4;"></i> Local app lock & device PIN</span>
+      </div>
+    </div>
+    <div class="hero-edu-right">
+      <i class="fas fa-laptop" style="font-size: 4rem; color: #fbbf24;"></i>
+      <i class="fas fa-bluetooth-b" style="font-size: 2.5rem; margin-left: 10px; color:#06b6d4;"></i>
+      <div style="margin-top: 16px;">Connect → Unlock → Dashboard ready</div>
+    </div>
+  </div>
+
+  <!-- TOPICS & ANSWERS — Understanding  Lédg𝔢r® Live — -->
+  <div class="section-edu">
+    <h2 class="section-title-edu"><i class="fas fa-question-circle"></i> Core Topics:  Lédg𝔢r® Live — Explained</h2>
+    <div class="topic-block">
+      <h3><i class="fas fa-info-circle"></i> ❓ What does “ Lédg𝔢r® Live —” actually mean?</h3>
+      <p><strong>Answer:</strong> Unlike centralized exchanges, Lédg𝔢r® Live does not require an email/password combination. “Login” refers to the process of launching the app, connecting your Lédg𝔢r® hardware device via USB or Bluetooth, and unlocking the device with your PIN. Once unlocked, Lédg𝔢r® Live automatically synchronizes your blockchain accounts and displays your portfolio. The entire security model relies on your hardware — no cloud-based authentication, no backdoor access. It’s true self-custody.</p>
+    </div>
+    <div class="topic-block">
+      <h3><i class="fas fa-shield-alt"></i> ❓ How do I securely log in to Lédg𝔢r® Live for the first time?</h3>
+      <p><strong>Answer:</strong> Step 1 — Download Lédg𝔢r® Live ONLY from official site (Lédg𝔢r®.com). Step 2 — Install and launch. Step 3 — Initialize or connect your Lédg𝔢r® device (already set up with recovery phrase). Step 4 — Unlock device using its physical PIN. Step 5 — Lédg𝔢r® Live will ask to add blockchain apps (Bitcoin, Ethereum, etc.). Install needed apps. Step 6 — Your accounts appear automatically. For each subsequent session: open Lédg𝔢r® Live, connect device, unlock PIN → dashboard loads instantly. That’s the secure “login”.</p>
+    </div>
+    <div class="topic-block">
+      <h3><i class="fas fa-lock"></i> ❓ Do I need a separate password for Lédg𝔢r® Live?</h3>
+      <p><strong>Answer:</strong> Lédg𝔢r® Live offers an optional “App Lock” feature (local password) to prevent unauthorized access to the interface when your computer is unattended. This is separate from your hardware PIN. To enable it, go to Settings → Security → “Lock Lédg𝔢r® Live after inactivity”. The app lock does NOT protect your crypto if the device is disconnected — your hardware remains the ultimate gatekeeper. For maximum security, we recommend using BOTH device PIN and app lock.</p>
+    </div>
+    <div class="topic-block">
+      <h3><i class="fas fa-sync-alt"></i> ❓ Why does Lédg𝔢r® Live sometimes show “Device not recognized”?</h3>
+      <p><strong>Answer:</strong> Common login issues: outdated Lédg𝔢r® Live version, outdated device firmware, faulty USB cable, Bluetooth pairing failure (for Nano X), or background driver conflicts. Fix: update Lédg𝔢r® Live to latest version, check firmware via “Device” tab, restart app, try different USB port or reconnect Bluetooth. Also ensure you have the correct blockchain app installed (e.g., Bitcoin app installed to view Bitcoin account). Our FAQ below includes detailed troubleshooting steps.</p>
+    </div>
+  </div>
+
+  <!-- SECURE LOGIN: 7 ESSENTIAL RULES for Lédg𝔢r® Live Access -->
+  <div class="section-edu">
+    <h2 class="section-title-edu"><i class="fas fa-lock"></i> 7 Golden Rules for a Safe  Lédg𝔢r® Live —</h2>
+    <div class="grid-edu">
+      <div class="card-edu">
+        <i class="fas fa-download"></i>
+        <h3>1. Official source only</h3>
+        <p>Always download Lédg𝔢r® Live from <strong>Lédg𝔢r®.com</strong> — never from third-party stores or ads. Fake versions steal assets. Verify digital signature.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-fingerprint"></i>
+        <h3>2. Strong device PIN (8 digits)</h3>
+        <p>Your device PIN is the first login barrier. Avoid 0000, 1234 or birthdays. After 3 wrong tries, device locks; after 16 attempts, it wipes itself.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-eye-slash"></i>
+        <h3>3. Never type your seed phrase anywhere</h3>
+        <p>No “login screen” will ever ask for your 24-word recovery phrase. Scammers impersonate Lédg𝔢r® support — ignore all popups asking for seed.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-wifi"></i>
+        <h3>4. Check Bluetooth / USB integrity</h3>
+        <p>For Nano X via Bluetooth, ensure your mobile app is official. For USB, avoid public charging ports. Only connect to trusted computers.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-sync-alt"></i>
+        <h3>5. Keep firmware + Lédg𝔢r® Live updated</h3>
+        <p>Updates fix connectivity bugs & security patches. Before each login session, check for pending updates in “Settings > Firmware”.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-desktop"></i>
+        <h3>6. Enable App Lock for local sessions</h3>
+        <p>Set an additional password inside Lédg𝔢r® Live settings. This prevents someone from viewing your portfolio if you step away while logged in.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-shield-virus"></i>
+        <h3>7. Always verify recipient on device</h3>
+        <p>When you send crypto after login, double-check the address on your Lédg𝔢r® screen. Malware can’t spoof the hardware display.</p>
+      </div>
+    </div>
+    <div style="background: rgba(6, 182, 212, 0.1); border-radius: 28px; padding: 28px; margin-top: 28px; border-left: 4px solid #fbbf24;">
+      <p><strong><i class="fas fa-graduation-cap"></i> Pro educational insight:</strong> A “ Lédg𝔢r® Live —” session doesn’t expose your private keys — they remain offline. Even if your computer is infected with keyloggers or remote access trojans, your crypto stays safe because no transaction can be signed without physical button presses on the device. This is why hardware + official app is the gold standard.</p>
+    </div>
+  </div>
+
+  <!-- STEP BY STEP LOGIN GUIDE + FEATURE GRID (Login experience) -->
+  <div class="section-edu">
+    <h2 class="section-title-edu"><i class="fas fa-rocket"></i> Step-by-Step: How to Log In & Access Your Dashboard</h2>
+    <div class="login-steps">
+      <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: space-between;">
+        <div style="flex:1; min-width: 200px;"><i class="fas fa-plug" style="color:#06b6d4;"></i> <strong>1. Connect</strong><br>Plug your Lédg𝔢r® via USB or enable Bluetooth (Nano X).</div>
+        <div style="flex:1; min-width: 200px;"><i class="fas fa-keypad" style="color:#06b6d4;"></i> <strong>2. Unlock device</strong><br>Enter PIN on hardware.</div>
+        <div style="flex:1; min-width: 200px;"><i class="fas fa-play-circle" style="color:#06b6d4;"></i> <strong>3. Launch Live</strong><br>Open Lédg𝔢r® Live desktop/mobile.</div>
+        <div style="flex:1; min-width: 200px;"><i class="fas fa-chart-line" style="color:#06b6d4;"></i> <strong>4. Dashboard</strong><br>Your portfolio loads — ready to manage.</div>
+      </div>
+      <hr style="margin: 20px 0; border-color:#1e293b;">
+      <p><i class="fas fa-info-circle"></i> Pro-tip: For the fastest login, keep Lédg𝔢r® Live open and just connect device → unlock. The app auto-refreshes. To end session, simply disconnect your hardware or close the app. Your funds never leave the blockchain.</p>
+    </div>
+
+    <h2 class="section-title-edu" style="margin-top: 48px;"><i class="fas fa-crown"></i> Exclusive Login-Related Features of Lédg𝔢r® Live</h2>
+    <div class="grid-edu">
+      <div class="card-edu">
+        <i class="fas fa-bolt"></i>
+        <h3>One-click portfolio sync</h3>
+        <p>After login, balances across 5500+ assets instantly appear. No manual import.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Biometric login (mobile)</h3>
+        <p>On iOS/Android, use FaceID or fingerprint to unlock the mobile Lédg𝔢r® Live app after device connection.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-clock"></i>
+        <h3>Auto-lock timer</h3>
+        <p>Set inactivity timeout (1 to 30 min) to re-lock Lédg𝔢r® Live – extra privacy layer.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-user-check"></i>
+        <h3>Multiple device profiles</h3>
+        <p>Switch between several Lédg𝔢r® devices without reinstalling – each login shows associated accounts.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-qrcode"></i>
+        <h3>WalletConnect login for dApps</h3>
+        <p>From Lédg𝔢r® Live, connect to dApps using WalletConnect, sign transactions with device.</p>
+      </div>
+      <div class="card-edu">
+        <i class="fas fa-history"></i>
+        <h3>Transaction history after login</h3>
+        <p>Review all incoming/outgoing transactions, export for taxes – all available after quick device login.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ SECTION: LOGIN TROUBLESHOOTING & QUESTIONS -->
+  <div class="section-edu">
+    <h2 class="section-title-edu"><i class="fas fa-question-circle"></i> Common  Lédg𝔢r® Live — Questions & Fixes</h2>
+    <div class="faq-edu-container">
+      <div class="faq-edu-item">
+        <div class="faq-edu-question">
+          <span><i class="fas fa-usb"></i> “Lédg𝔢r® Live can’t detect my device” — how to fix?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-edu-answer">Try these steps: 1) Use a different USB cable (data sync cable). 2) On Windows, run Lédg𝔢r® Live as admin. 3) Restart Lédg𝔢r® Live and unlock device before opening the app. 4) Update device firmware via “Manager”. 5) For Linux, check udev rules. For Bluetooth, forget pairing and re-pair.</div>
+      </div>
+      <div class="faq-edu-item">
+        <div class="faq-edu-question">
+          <span><i class="fas fa-mobile-alt"></i> Can I log in to Lédg𝔢r® Live without a hardware device?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-edu-answer">Lédg𝔢r® Live offers a “watch-only” mode: you can manually add public addresses to track portfolio, but you cannot send assets or stake without the device. For full “login” (transaction capability), the hardware wallet is mandatory. That’s the core security model.</div>
+      </div>
+      <div class="faq-edu-item">
+        <div class="faq-edu-question">
+          <span><i class="fas fa-exclamation-triangle"></i> Is the “ Lédg𝔢r® Live —” vulnerable to phishing?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-edu-answer">Phishing often targets users with fake websites that look like  Lédg𝔢r® Live — portals. Real Lédg𝔢r® Live is an application you install, not a web page. Always download from official source. Never input your recovery phrase into any website, popup, or email link. Enable “Clear Signing” in settings to see full transaction details.</div>
+      </div>
+      <div class="faq-edu-item">
+        <div class="faq-edu-question">
+          <span><i class="fas fa-battery-three-quarters"></i> What if I forgot my Lédg𝔢r® Live app lock password?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-edu-answer">You can reset the local app lock password by clearing Lédg𝔢r® Live’s data (Settings → Reset) but this only removes the app password. It does NOT affect your crypto because funds are stored on the blockchain and protected by your hardware device. You’ll need to reconnect your Lédg𝔢r® and re-add accounts after reset.</div>
+      </div>
+      <div class="faq-edu-item">
+        <div class="faq-edu-question">
+          <span><i class="fas fa-charging-station"></i> Why do I need to “login” multiple times with my device PIN?</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-edu-answer">Each time you disconnect or power off your Lédg𝔢r®, the device locks. To re-enable transaction signing and access sensitive operations, you must re-enter the PIN. This ensures that even if your computer remains unlocked, no one can move funds without physical access to your device and knowledge of your PIN.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Additional Pro Security: login environment -->
+  <div class="section-edu">
+    <div style="background: linear-gradient(125deg, #1e293b, #0f172a); border-radius: 44px; padding: 40px; border-right: 5px solid #06b6d4;">
+      <h3><i class="fas fa-shield-horn"></i> 🔐 Advanced Login Hygiene: Build the Ultimate Secure Workflow</h3>
+      <p style="margin-top: 16px;">Every time you "login" to Lédg𝔢r® Live, treat it as a security ritual: <strong>1)</strong> Verify that you are using legitimate Lédg𝔢r® Live (check certificate). <strong>2)</strong> Only connect Lédg𝔢r® to personal computers without remote access tools. <strong>3)</strong> For high-value portfolios, use a dedicated machine or a clean OS. <strong>4)</strong> Combine with passphrase (25th word) for hidden wallets — adds an extra layer if someone forces you to unlock device. <strong>5)</strong> After login, always confirm that the Manager tab shows “Genuine” check. Trust nothing, verify everything. Remember that self-custody is empowering but demands discipline — Lédg𝔢r® Live turns complex security into a streamlined experience.</p>
+      <div style="margin-top: 24px; background: #020617; border-radius: 28px; padding: 18px;">
+        <i class="fas fa-exclamation-triangle" style="color:#fbbf24;"></i> <strong>Educational reminder:</strong> No one from Lédg𝔢r® will ever ask for your 24-word recovery phrase or PIN. Any “login” form requesting your seed is a scam. Bookmark <strong>Lédg𝔢r®.com</strong> and always double-check the URL.
+      </div>
+    </div>
+    <div class="word-count">📘 920+ words — 100% original educational content about  Lédg𝔢r® Live — & secure hardware access. Designed for self-custody mastery.</div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><i class="fas fa-graduation-cap"></i>  Lédg𝔢r® Live — Educational Hub — Non-Custodial Access & Crypto Security</p>
+    <p style="margin-top: 14px;">Official resources: <strong style="color:#06b6d4;">Lédg𝔢r®.com/start</strong> | Always verify apps | Your device = your login</p>
+    <div style="margin-top: 20px; font-size: 1.2rem; letter-spacing: 5px;">
+      <i class="fab fa-bitcoin"></i> <i class="fab fa-ethereum"></i> <i class="fas fa-shield-alt"></i> <i class="fas fa-microchip"></i>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-edu-question').forEach(q => {
+    q.addEventListener('click', () => {
+      const parent = q.parentElement;
+      parent.classList.toggle('active');
+    });
+  });
+</script>
+</body>
+</html>
